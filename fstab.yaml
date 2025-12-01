@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p133911-e1313536.adobeaemcloud.com/bin/franklin.delivery/jalagari/aem-forms-demo/main"
+    url: "https://author-p133911-e1313536.adobeaemcloud.com/bin/franklin.delivery/rohittem0342/workshop/main"
     type: "markup"
     suffix: ".html"
